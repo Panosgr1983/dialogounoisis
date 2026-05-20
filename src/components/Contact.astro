@@ -3,7 +3,7 @@
 
 <section id="contact" class="contact section-padding">
   <div class="container">
-    <div class="section-header text-center mb-12">
+    <div class="section-header section-alt-blue text-center mb-12">
       <h2 class="section-title">Επικοινωνία</h2>
       <p class="section-subtitle">
         Δεν χρειάζεται να αντιμετωπίζετε τις δυσκολίες μόνοι σας. Είμαστε εδώ για να σας υποστηρίξουμε.
@@ -95,9 +95,8 @@
                 <option value="">Επιλέξτε θέμα</option>
                 <option value="counseling">Συμβουλευτική και Ψυχοθεραπεία</option>
                 <option value="couples">Συμβουλευτική Ζεύγους</option>
-                <option value="life-coaching">Life Coaching</option>
-                <option value="nlp">NLP Coaching</option>
                 <option value="parents">Συμβουλευτική Γονέων</option>
+                <option value="career">Επαγγελματικός Προσανατολισμός</option>
                 <option value="career">Επαγγελματικός Προσανατολισμός</option>
                 <option value="child">Παιδική - Εφηβική Ψυχολογία</option>
                 <option value="other">Άλλο</option>
@@ -109,7 +108,7 @@
               <textarea id="message" name="message" rows="5" required></textarea>
             </div>
             
-            <button type="submit" class="btn btn-primary submit-btn">Αποστολή Μηνύματος</button>
+            <button type="submit" class="btn btn-fistiki submit-btn">Αποστολή Μηνύματος</button>
           </form>
         </div>
       </div>
@@ -119,18 +118,18 @@
 
 <style>
   .contact {
-    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    background: linear-gradient(135deg, #FBF3EC 0%, #EAD5C4 100%);
   }
 
   .section-title {
     font-size: 2.5rem;
-    color: #1f2937;
+    color: #111111;
     margin-bottom: 1rem;
   }
 
   .section-subtitle {
     font-size: 1.2rem;
-    color: #6b7280;
+    color: #6D5843;
     max-width: 600px;
     margin: 0 auto;
   }
@@ -142,7 +141,7 @@
   }
 
   .contact-card, .form-card {
-    background: white;
+    background: linear-gradient(135deg, #FFF0E9 0%, #e0e7ff 100%);
     padding: 2.5rem;
     border-radius: 16px;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
@@ -150,12 +149,12 @@
 
   .contact-card h3, .form-card h3 {
     font-size: 1.75rem;
-    color: #1f2937;
+    color: #111111;
     margin-bottom: 0.5rem;
   }
 
   .subtitle {
-    color: #667eea;
+    color: #D9735D;
     font-weight: 500;
     margin-bottom: 2rem;
   }
@@ -178,24 +177,24 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #f3f4f6;
+    background: #F9E9DD;
     border-radius: 8px;
     flex-shrink: 0;
   }
 
   .contact-text h4 {
-    color: #1f2937;
+    color: #111111;
     margin-bottom: 0.25rem;
     font-size: 1rem;
   }
 
   .contact-text p {
-    color: #6b7280;
+    color: #6D5843;
     margin-bottom: 0.25rem;
   }
 
   .social-links h4 {
-    color: #1f2937;
+    color: #111111;
     margin-bottom: 1rem;
   }
 
@@ -221,7 +220,7 @@
   }
 
   .social-btn.facebook {
-    background: #1877f2;
+    background: #D9735D;
     color: white;
   }
 
@@ -231,7 +230,7 @@
   }
 
   .form-card p {
-    color: #6b7280;
+    color: #6D5843;
     margin-bottom: 2rem;
   }
 
@@ -247,7 +246,7 @@
   }
 
   .form-group label {
-    color: #374151;
+    color: #D7B29E;
     font-weight: 500;
     margin-bottom: 0.5rem;
   }
@@ -256,7 +255,7 @@
   .form-group select,
   .form-group textarea {
     padding: 0.75rem;
-    border: 2px solid #e5e7eb;
+    border: 2px solid #E7D2C1;
     border-radius: 8px;
     font-size: 1rem;
     transition: border-color 0.3s ease;
@@ -266,7 +265,7 @@
   .form-group select:focus,
   .form-group textarea:focus {
     outline: none;
-    border-color: #667eea;
+    border-color: #D9735D;
   }
 
   .submit-btn {
@@ -301,9 +300,10 @@
 
 <script>
   document.addEventListener('DOMContentLoaded', function() {
-    const form = document.querySelector('.contact-form');
+    const form = document.querySelector('.contact-form') as HTMLFormElement | null;
+    if (!form) return;
     
-    form?.addEventListener('submit', function(e) {
+    form.addEventListener('submit', function(e) {
       e.preventDefault();
       
       // Get form data
